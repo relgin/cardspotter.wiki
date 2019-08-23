@@ -31,3 +31,4 @@ Before you begin, clone the CardSpotter repository. [How to clone a repository](
 ## To update the database (magic.db)
 1. Open CardSpotter.sln (Visual Studio 2015)
 2. Run the CSDB project
+3. Move the magic.db file created in the root directory to the MagicCardSpotter exention directory
