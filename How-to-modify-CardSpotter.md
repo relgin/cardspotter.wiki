@@ -3,7 +3,7 @@ Thank you for your interest.
 Before you begin, clone the CardSpotter repository. [How to clone a repository](https://help.github.com/en/articles/cloning-a-repository)
 
 ## To modify anything but the image matching code (cardspotter.wasm)
-1. Made the desired changes in the extension folder (MagicCardSpotter)
+1. Make the desired changes in the extension folder (MagicCardSpotter)
 2. Load the MagicCardSpotter folder as an extension (Chrome on Windows)
 	1. Go to chrome://extensions
 	2. Enable Developer mode. (checkbox in the upper-right corner)
