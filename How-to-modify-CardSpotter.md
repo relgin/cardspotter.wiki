@@ -18,13 +18,13 @@ Before you begin, clone the CardSpotter repository. [How to clone a repository](
 5. To actually build the image matching WebAssembly used by the extension - keep reading.
 
 ## To actually build the image matching WebAssembly used by the extension (cardspotter.wasm)
-1. Install Windows Subsystem for Linux - Ubuntu using the instructions here: https://docs.microsoft.com/en-us/windows/wsl/install-win10
+1. Install Windows Subsystem for Linux - Ubuntu 18.04 using the instructions here: https://docs.microsoft.com/en-us/windows/wsl/install-win10
 2. From the Linux command line install python 2.7.
 	1. sudo apt update
 	2. sudo apt upgrade
 	3. sudo apt install python2.7
-3. Download [Emsdk 1.38.21 and OpenCV 4.0.1 with prebuilt dependecies](https://drive.google.com/open?id=1yX-rDAqLdsOB1eRgUq45K8qBhxwGgWOo) and extract them to the Code directory.
-4. From the Linux command line in the Code directory run ./buildwasm.sh this will replace the cardspotter.wasm and cardspotter.js in the MagicCardSpotter directory.
+3. Clone latest emsdk and opencv (currently 4.30) from github to the Code directory.
+4. From the Linux command line in the Code directory run ./buildlib.sh this will replace the cardspotter.wasm and cardspotter.js in the MagicCardSpotter directory.
 
 
 
